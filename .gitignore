@@ -1,0 +1,6 @@
+1_input/**
+2_tmp/**
+3_output/**
+!1_input/**/*.md
+!2_tmp/**/*.md
+!3_output/**/*.md

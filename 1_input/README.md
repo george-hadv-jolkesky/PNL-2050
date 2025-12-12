@@ -1,0 +1,1 @@
+# All inputs are stored here. All data bases are webscraped.

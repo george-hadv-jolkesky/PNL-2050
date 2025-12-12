@@ -1,0 +1,1 @@
+# All outputs are stored here. Filtered bases are stored in the bases folder, inside the output folder.
