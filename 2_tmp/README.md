@@ -1,1 +1,0 @@
-# This folder stores temporary data bases used during processing.
