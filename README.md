@@ -1,1 +1,1 @@
-# This code consolidates all PNL (Brazil's National Logistical Plan) 2050 projections in one single data base, including base and tranformative scenarios. It also generates filtered bases specifically for import, export and internal cargo flows.
+# This code consolidates all PNL (Brazil's National Logistics Plan) 2050 projections in one single data base, including base and tranformative scenarios. It also generates filtered bases specifically for import, export and internal cargo flows.
